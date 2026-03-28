@@ -1,4 +1,4 @@
 RewriteEngine On
-RewriteBase /teste/public/
+RewriteBase /auth/public/
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]

@@ -39,7 +39,7 @@ class AuthController
         Validator::min($password, 8);
 
         if($this->model->store($email, $password, $username)){
-            header('Location: /teste/login');
+            header('Location: /auth/login');
             exit;
         }
     }
@@ -65,10 +65,10 @@ class AuthController
                 'isLogged' => true
             ];
 
-            header('Location: /teste/dashboard');
+            header('Location: /auth/dashboard');
             exit;
         }else{
-            header('Location: /teste/signup');
+            header('Location: /auth/signup');
             exit;
         }
     }
@@ -81,7 +81,7 @@ class AuthController
 
         session_regenerate_id(true);
 
-        header('Location: /teste/login');
+        header('Location: /auth/login');
         exit;
     }
 }

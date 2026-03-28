@@ -15,7 +15,7 @@ class Router
             $uri    = Uri::getUri('path');
 
             // ajuste caso use /teste como base
-            $basePath = '/teste';
+            $basePath = '/auth';
             $uri = str_replace($basePath, '', $uri);
 
             if (!isset($routes[$method])) {

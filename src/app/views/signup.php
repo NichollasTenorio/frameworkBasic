@@ -19,7 +19,7 @@ require_once __DIR__ . "/utilities/loginNavbar.php";
                     <h2 class="" style="line-height: 1;">SignUpr</h2>
                     <i class="fa-solid fa-list-check" style="font-size: 1.5rem; line-height: 1;"></i>
                 </div>
-                <form action="/teste/signup" method="post">
+                <form action="/auth/signup" method="post">
                     <div class="mb-3">
                         <label for="exampleInputEmail1" class="form-label">Username</label>
                         <input name="username" type="text" class="form-control" id="exampleInputUsername" aria-describedby="usernameHelp" required>
@@ -34,7 +34,7 @@ require_once __DIR__ . "/utilities/loginNavbar.php";
                         <input name="password" type="password" class="form-control" id="exampleInputPassword1" required>
                     </div>
                     <div class="text-center">
-                        <a href="/teste/login">Already have an account? Log in.</a>
+                        <a href="/auth/login">Already have an account? Log in.</a>
                     </div>
                     <div class="d-grid gap-2 mt-4">
                         <button name="submit" type="submit" class="btn btn-primary">Submit</button>
